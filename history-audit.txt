@@ -1,0 +1,41 @@
+962c0eb Added collaboration details
+d071f8a Added development information
+17f5a67 Added project introduction
+5d0b9e4 Merge pull request #1 from Shravya2406/feature/update-readme
+75ea9a8 Updated README file
+0da6246 Initial project commit1
+8e43f4b Add testing notes
+26893ac Add ui fix notes
+024edd5 Add useful notes
+0421c65 Revert "Add wrong change"
+edb55c0 Add wrong change
+9355989 Add incorrect change
+ed93071 Complete project documentation
+647d663 Resolved merge conflict
+779a1c0 Updated sample file in main
+54c1a83 Updated sample file in bugfix-ui
+fa6b8c8 c2
+e5d2a11 c1
+ea708e9 Third commit
+34d60da Second commit
+5b78be9 First commit
+17f5a67c (Shravya 2026-12-12 20:35:33 +0530  1) \## About the Project
+34d60da6 (Shravya 2026-10-28 19:24:32 +0530  2) 
+34d60da6 (Shravya 2026-10-28 19:24:32 +0530  3) 
+34d60da6 (Shravya 2026-10-28 19:24:32 +0530  4) 
+17f5a67c (Shravya 2026-12-12 20:35:33 +0530  5) This project demonstrates basic Git and GitHub operations.
+75ea9a87 (Shravya 2026-12-12 20:03:50 +0530  6) 
+d071f8a1 (Shravya 2026-12-12 20:36:45 +0530  7) 
+d071f8a1 (Shravya 2026-12-12 20:36:45 +0530  8) 
+d071f8a1 (Shravya 2026-12-12 20:36:45 +0530  9) \## Development
+d071f8a1 (Shravya 2026-12-12 20:36:45 +0530 10) 
+d071f8a1 (Shravya 2026-12-12 20:36:45 +0530 11) 
+d071f8a1 (Shravya 2026-12-12 20:36:45 +0530 12) 
+d071f8a1 (Shravya 2026-12-12 20:36:45 +0530 13) The project uses feature branches for development.
+d071f8a1 (Shravya 2026-12-12 20:36:45 +0530 14) 
+962c0ebf (Shravya 2026-12-12 20:38:20 +0530 15) ## Collaboration
+962c0ebf (Shravya 2026-12-12 20:38:20 +0530 16) 
+962c0ebf (Shravya 2026-12-12 20:38:20 +0530 17) 
+962c0ebf (Shravya 2026-12-12 20:38:20 +0530 18) 
+962c0ebf (Shravya 2026-12-12 20:38:20 +0530 19) Changes are reviewed through GitHub Pull Requests.
+962c0ebf (Shravya 2026-12-12 20:38:20 +0530 20) 
